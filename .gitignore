@@ -1,0 +1,3 @@
+# ZIP-Pakete werden als Release-Anhänge veröffentlicht, nicht im Git abgelegt.
+*.zip
+*.zip.sha256
